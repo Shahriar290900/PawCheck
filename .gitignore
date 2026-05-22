@@ -1,0 +1,10 @@
+# SECURITY: Never commit environment variables
+.env
+*/.env
+**/.env
+*.env
+
+# IDE and OS files
+.DS_Store
+.vscode/
+.cursor/
